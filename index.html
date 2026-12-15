@@ -172,7 +172,7 @@ footer .lg{width:84px;color:var(--ink)}
 const it=document.getElementById('intro'),hd=document.getElementById('hd');
 const go=()=>it.classList.add('out');
 if(location.hash.indexOf('#cap')===0){it.style.display='none';document.querySelectorAll('.hero img').forEach(i=>i.style.animation='none');}
-else{let seen=false;try{seen=sessionStorage.getItem('mc-intro')==='1';sessionStorage.setItem('mc-intro','1')}catch(e){}if(seen){it.style.display='none'}else{setTimeout(go,2600);it.addEventListener('click',go);}}
+else{let seen=false;try{const r=document.referrer?new URL(document.referrer):null;seen=!!(r&&r.host===location.host&&r.pathname!==location.pathname)}catch(e){}if(seen){it.style.display='none'}else{setTimeout(go,2600);it.addEventListener('click',go);}}
 const mn=document.getElementById('mn'),mb=document.getElementById('mb');mb.addEventListener('click',()=>{mn.classList.add('open');mb.setAttribute('aria-expanded','true')});document.getElementById('mc').addEventListener('click',()=>{mn.classList.remove('open');mb.setAttribute('aria-expanded','false')});
 addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>innerHeight*.8));
 const sws=[...document.querySelectorAll('.sw')];let cur=0,auto=true;
