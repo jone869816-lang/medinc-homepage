@@ -1,4 +1,24 @@
+# Medi&C — www.medinc.co.kr
+# 검색엔진과 AI 검색·답변 서비스 모두 공개 페이지를 읽을 수 있도록 허용합니다.
+
 User-agent: *
+Allow: /
+Disallow: /apps-script/
+
+# AI search / answer engines (explicitly allowed)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Daumoa
 Allow: /
 Disallow: /apps-script/
 
